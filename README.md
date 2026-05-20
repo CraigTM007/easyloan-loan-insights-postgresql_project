@@ -1,3 +1,5 @@
+THIS PROJECT ORIGINATED FROM DATACAMP
+
 # Loan Insights SQL Data Cleaning & Analysis
 
 ## Project Overview
